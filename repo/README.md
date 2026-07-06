@@ -1,4 +1,4 @@
-# 🏟️ Air University Sports Complex Management System
+# 🏟️  University Sports Complex Management System
 
 A console-based **C++** application for managing members, sport bookings, and equipment at a university sports complex. Built as a Programming Fundamentals semester project, it uses simple file I/O (CSV) for persistent storage — no external database required.
 
@@ -69,8 +69,7 @@ Password: 1234
 This was a group project for the Programming Fundamentals course at Air University:
 
 - Muhammad Hussain Awan
-- Muhammad Shafay
-- Syed Muhammad Wahaj Hussain Tirmizi
+
 
 ## 📄 License
 
